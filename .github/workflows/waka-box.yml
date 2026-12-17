@@ -1,7 +1,6 @@
-# 每天自动更新 README：最近文章 + wakatime 编码统计
+# 每天自动更新 README：最近文章 + wakatime 语言统计
 # 1. waka-readme：语言统计（<!--START_SECTION:waka-->）
 # 2. blog_feed.py：博客最新文章（<!--START_SECTION:blog-->）
-# 3. waka_stats.py：详细统计（<!--START_SECTION:devstats-->），含 AI 编码详情/编辑器/OS/活动类别
 name: Update Profile README
 
 on:
@@ -34,25 +33,19 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
-      # 第三步：更新博客最新文章（失败不阻塞后续 wakatime 统计更新）
+      # 第三步：更新博客最新文章（失败不阻塞后续提交）
       - name: Update recent blog posts
         continue-on-error: true
         run: python3 .github/scripts/blog_feed.py
 
-      # 第四步：生成详细统计区块（AI 编码/编辑器/OS/活动类别）
-      - name: Update detailed dev stats
-        env:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
-        run: python3 .github/scripts/waka_stats.py
-
-      # 第五步：提交并推送 blog / devstats 区块
+      # 第四步：提交并推送 blog 区块
       - name: Commit README updates
         run: |
           git config user.name "GitHub Action"
           git config user.email "action@github.com"
           git add README.md
           if ! git diff --cached --quiet; then
-            git commit -m "chore: update wakatime detailed stats"
+            git commit -m "chore: update profile README"
             # 若 waka-readme 本次运行也提交过，先 rebase 到最新 main 再 push，避免 non-fast-forward 被拒
             git pull --rebase origin main
             git push
