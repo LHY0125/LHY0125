@@ -12,16 +12,11 @@
 
 ---
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/stack-dark.svg"><img alt="" src="assets/icons/stack-light.svg" width="20" height="20"></picture> 技术栈
+### 🧰 技术栈
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tech-stack-dark.svg">
-    <img alt="Tech stack: Rust, C, C++, Python, TypeScript, Java, Go, Tauri" src="assets/tech-stack-light.svg" width="736" height="44">
-  </picture>
-</p>
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white) ![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Tauri](https://img.shields.io/badge/-Tauri-FFC131?style=flat-square&logo=tauri&logoColor=white)
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/projects-dark.svg"><img alt="" src="assets/icons/projects-light.svg" width="20" height="20"></picture> 精选项目
+### 🚀 精选项目
 
 | 项目 | 简介 | 技术栈 |
 | --- | --- | --- |
@@ -33,7 +28,7 @@
 
 更多项目见 [GitHub 仓库](https://github.com/LHY0125?tab=repositories) 与 [个人 Gitea](https://lhy-git.liuhangyv.top)。
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/stats-dark.svg"><img alt="" src="assets/icons/stats-light.svg" width="20" height="20"></picture> GitHub 统计
+### 📈 GitHub 统计
 
 <table>
   <tr>
@@ -52,7 +47,7 @@
   </tr>
 </table>
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/blog-dark.svg"><img alt="" src="assets/icons/blog-light.svg" width="20" height="20"></picture> 最近文章
+### 📝 最近文章
 
 <!--START_SECTION:blog-->
 
@@ -68,7 +63,7 @@
 
 ---
 
-### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/coding-dark.svg"><img alt="" src="assets/icons/coding-light.svg" width="20" height="20"></picture> WakaTime 编码统计（近 7 天）
+### 📊 WakaTime 编码统计（近 7 天）
 
 <!--START_SECTION:waka-->
 
