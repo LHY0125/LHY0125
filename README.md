@@ -41,8 +41,8 @@
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LHY0125&show_icons=true&hide_border=true&include_all_commits=true&custom_title=LHY0125%20GitHub%20Stats&theme=dark">
-        <img alt="GitHub stats of @LHY0125" src="https://github-readme-stats.vercel.app/api?username=LHY0125&show_icons=true&hide_border=true&include_all_commits=true&custom_title=LHY0125%20GitHub%20Stats">
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LHY0125&show_icons=true&hide_border=true&custom_title=LHY0125%20GitHub%20Stats&theme=dark">
+        <img alt="GitHub stats of @LHY0125" src="https://github-readme-stats.vercel.app/api?username=LHY0125&show_icons=true&hide_border=true&custom_title=LHY0125%20GitHub%20Stats">
       </picture>
     </td>
     <td align="center">
