@@ -1,15 +1,72 @@
-## LHY0125
+<div align="center">
+
+## Hi, I'm LHY0125 👋
 
 [![wakatime](https://wakatime.com/badge/user/9747123e-0660-43be-a937-7b33dfdc85b4.svg)](https://wakatime.com/@9747123e-0660-43be-a937-7b33dfdc85b4)
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=184123690" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=184123690&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @LHY0125" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=184123690&image_size=auto&color_scheme=light" width="771" height="auto">
-  </picture>
-</a>
+河南理工大学计算机学院学生 · 用 Rust / C / Python / TypeScript 造工具
 
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
+[博客](https://blog.liuhangyv.top) · [GitHub](https://github.com/LHY0125) · [个人仓库](https://lhy-git.liuhangyv.top) · [协会仓库](https://gitea.liuhangyv.top)
+
+</div>
+
+---
+
+### 🧰 技术栈
+
+![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
+![C](https://img.shields.io/badge/-C-A8B9CC?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/-C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/-Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Go](https://img.shields.io/badge/-Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Tauri](https://img.shields.io/badge/-Tauri-FFC131?style=flat-square&logo=tauri&logoColor=white)
+
+### 🚀 精选项目
+
+| 项目 | 简介 | 技术栈 |
+| --- | --- | --- |
+| [PathEditor](https://github.com/LHY0125/PathEditor) | Windows 系统环境变量（PATH）可视化管理工具 | Rust · Tauri 2 · React |
+| [ugreen-nas-cli](https://github.com/LHY0125/ugreen-nas-cli) | 绿联 UGOS Pro OpenCLI 命令行工具，面向 AI Agent 只读优先 | Rust |
+| [UGNoteTool](https://github.com/LHY0125/UGNoteTool) | 绿联云笔记 `.ugnote` ⇄ Markdown 双向转换，纯标准库 | Python |
+| [lstm-sentiment-system](https://github.com/LHY0125/lstm-sentiment-system) | 基于 LSTM 的中文网络评论情感分类系统 | PyTorch · Flask · React |
+| [Gobang-Game](https://github.com/LHY0125/Gobang-Game) | 五子棋桌面应用 | Rust · Tauri · React |
+
+更多项目见 [GitHub 仓库](https://github.com/LHY0125?tab=repositories) 与 [个人 Gitea](https://lhy-git.liuhangyv.top)。
+
+### 📈 GitHub 统计
+
+<table>
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=LHY0125&show_icons=true&hide_border=true&include_all_commits=true&custom_title=LHY0125%20GitHub%20Stats&theme=dark">
+        <img alt="GitHub stats of @LHY0125" src="https://github-readme-stats.vercel.app/api?username=LHY0125&show_icons=true&hide_border=true&include_all_commits=true&custom_title=LHY0125%20GitHub%20Stats">
+      </picture>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=LHY0125&layout=compact&hide_border=true&langs_count=8&theme=dark">
+        <img alt="Top languages of @LHY0125" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LHY0125&layout=compact&hide_border=true&langs_count=8">
+      </picture>
+    </td>
+  </tr>
+</table>
+
+### 📝 最近文章
+
+<!--START_SECTION:blog-->
+
+- [当写代码变成对着 AI 吼：xQc 的 Rage Coding 到底在跑什么](https://blog.liuhangyv.top/archives/xqc-rage-coding) — 2026-12-17
+- [八台机器，一个网页入口：Termix 跳板机使用心得](https://blog.liuhangyv.top/archives/termix-bastion-notes) — 2026-11-22
+- [nginx -t 全绿，4 条警告还在：默认 server 被加载了两遍](https://blog.liuhangyv.top/archives/openresty-duplicate-default-server) — 2026-11-22
+- [300 个账号之后，我才发现 Bitwarden 最难的不是记密码](https://blog.liuhangyv.top/archives/bitwarden-300-accounts) — 2026-11-18
+- [从 43 GB 到三个目录：我把七种编程语言全搬进了 Scoop](https://blog.liuhangyv.top/archives/python-upgrade-language-toolchain-scoop-migration) — 2026-11-09
+
+<!--END_SECTION:blog-->
+
+更多文章见 [blog.liuhangyv.top](https://blog.liuhangyv.top)。
 
 ---
 
