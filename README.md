@@ -51,11 +51,11 @@
 
 <!--START_SECTION:blog-->
 
+- [xQc 想读几本书了](https://blog.liuhangyv.top/archives/xqc-read-books) — 2026-12-20
 - [当写代码变成对着 AI 吼：xQc 的 Rage Coding 到底在跑什么](https://blog.liuhangyv.top/archives/xqc-rage-coding) — 2026-12-17
 - [八台机器，一个网页入口：Termix 跳板机使用心得](https://blog.liuhangyv.top/archives/termix-bastion-notes) — 2026-11-22
 - [nginx -t 全绿，4 条警告还在：默认 server 被加载了两遍](https://blog.liuhangyv.top/archives/openresty-duplicate-default-server) — 2026-11-22
 - [300 个账号之后，我才发现 Bitwarden 最难的不是记密码](https://blog.liuhangyv.top/archives/bitwarden-300-accounts) — 2026-11-18
-- [从 43 GB 到三个目录：我把七种编程语言全搬进了 Scoop](https://blog.liuhangyv.top/archives/python-upgrade-language-toolchain-scoop-migration) — 2026-11-09
 
 <!--END_SECTION:blog-->
 
